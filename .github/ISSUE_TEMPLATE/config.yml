@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 📖 Documentación
+    url: https://github.com/dvchinx/Easy-DictGenerator/blob/main/README.md
+    about: Lee la documentación completa del proyecto
+  - name: 💬 Discusiones
+    url: https://github.com/dvchinx/Easy-DictGenerator/discussions
+    about: Participa en discusiones de la comunidad
+  - name: ⭐ Dar Estrella
+    url: https://github.com/dvchinx/Easy-DictGenerator
+    about: Si te gusta el proyecto, ¡dale una estrella!

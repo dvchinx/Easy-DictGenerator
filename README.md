@@ -216,12 +216,37 @@ El generador muestra estadísticas al finalizar:
 
 ## 🤝 Contribuciones
 
-Las contribuciones son bienvenidas. Por favor:
-1. Fork el proyecto
-2. Crea una rama para tu feature (`git checkout -b feature/NuevaCaracteristica`)
-3. Commit tus cambios (`git commit -m 'Agregar nueva característica'`)
-4. Push a la rama (`git push origin feature/NuevaCaracteristica`)
-5. Abre un Pull Request
+¡Las contribuciones son bienvenidas y apreciadas! Este proyecto es de código abierto y se beneficia de la comunidad.
+
+### 🚀 Cómo Contribuir
+
+1. **🍴 Fork** el repositorio
+2. **🌿 Crea** tu rama de feature (`git checkout -b feature/AmazingFeature`)
+3. **💾 Commit** tus cambios (`git commit -m 'feat: Add AmazingFeature'`)
+4. **📤 Push** a la rama (`git push origin feature/AmazingFeature`)
+5. **🔀 Abre** un Pull Request
+
+### 📖 Guías
+
+- **[CONTRIBUTING.md](CONTRIBUTING.md)** - Guía completa de contribución
+- **[Código de Conducta](CONTRIBUTING.md#código-de-conducta)** - Normas de la comunidad
+- **[Issue Templates](.github/ISSUE_TEMPLATE/)** - Plantillas para reportar bugs o sugerir features
+
+### 💡 Formas de Contribuir
+
+- 🐛 **Reportar bugs** - Usa el [bug report template](.github/ISSUE_TEMPLATE/bug_report.md)
+- ✨ **Sugerir features** - Usa el [feature request template](.github/ISSUE_TEMPLATE/feature_request.md)
+- 📚 **Mejorar documentación** - Usa el [documentation template](.github/ISSUE_TEMPLATE/documentation.md)
+- 🚀 **Proponer generadores** - Usa el [new generator template](.github/ISSUE_TEMPLATE/new_generator.md)
+- 💻 **Contribuir código** - Revisa los [issues abiertos](https://github.com/dvchinx/Easy-DictGenerator/issues)
+- ⭐ **Dar una estrella** - ¡Ayuda a que más personas encuentren el proyecto!
+
+### 🏷️ Good First Issues
+
+¿Primera vez contribuyendo? Busca issues etiquetados como:
+- `good first issue` - Perfectos para empezar
+- `help wanted` - Necesitamos ayuda
+- `documentation` - Mejoras en docs
 
 ## 📄 Licencia
 
